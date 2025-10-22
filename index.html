@@ -3,28 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Weather Finder</title>
+  <title>Weather App</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
- <div class="weather-container">
-  <h1>Weather App</h1>
-  <div class="search-box">
-    <input type="text" id="city-input" placeholder="Enter city name..." />
-    <button id="search-btn">Search</button>
+  <div class="weather-container">
+    <h1>Weather App</h1>
+
+    <div class="search-box">
+      <input type="text" id="city-input" placeholder="Enter city name..." />
+      <button id="search-btn">Search</button>
+    </div>
+
+    <div class="weather-info">
+      <img id="weather-icon" src="" alt="Weather Icon" />
+      <p id="city-name"></p>
+      <p id="temperature"></p>
+      <p id="description"></p>
+      <p id="feels-like"></p>
+      <p id="humidity"></p>
+      <p id="wind"></p>
+      <p id="datetime"></p>
+    </div>
   </div>
 
-  <div class="weather-info">
-    <img id="weather-icon" src="" alt="Weather Icon" />
-    <p id="city-name"></p>
-    <p id="temperature"></p>
-    <p id="description"></p>
-    <p id="feels-like"></p>
-    <p id="humidity"></p>
-    <p id="wind"></p>
-    <p id="datetime"></p>
-  </div>
-</div>
-
+  <script src="script.js"></script>
 </body>
 </html>
