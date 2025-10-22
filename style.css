@@ -1,0 +1,125 @@
+/* ====== Global Styles ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0a0c23, #141539, #1a0733);
+  color: #e4e4ff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ====== Container ====== */
+.weather-container {
+  background: rgba(20, 20, 40, 0.7);
+  box-shadow: 0 0 40px rgba(98, 0, 255, 0.3);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  padding: 30px 40px;
+  width: 400px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.weather-container:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 60px rgba(120, 0, 255, 0.4);
+}
+
+/* ====== Title ====== */
+h1 {
+  font-size: 28px;
+  color: #a88bff;
+  margin-bottom: 20px;
+}
+
+/* ====== Search Box ====== */
+.search-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+#city-input {
+  width: 70%;
+  padding: 10px 14px;
+  border: 1px solid rgba(170, 140, 255, 0.3);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  color: #fff;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+#city-input:focus {
+  border-color: #a88bff;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+#search-btn {
+  padding: 10px 16px;
+  background: linear-gradient(135deg, #6a00ff, #9a00ff);
+  color: #fff;
+  font-size: 14px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#search-btn:hover {
+  background: linear-gradient(135deg, #8a2eff, #b34eff);
+  transform: scale(1.05);
+}
+
+/* ====== Weather Info ====== */
+.weather-info {
+  display: none;
+  animation: fadeIn 0.6s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#weather-icon {
+  width: 90px;
+  height: 90px;
+  margin: 10px 0;
+}
+
+p {
+  font-size: 16px;
+  margin: 8px 0;
+  color: #cfcfff;
+}
+
+#city-name {
+  font-size: 20px;
+  font-weight: 600;
+  color: #bdaaff;
+}
+
+/* ====== Date & Time ====== */
+#datetime {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #9b8cff;
+  opacity: 0.8;
+}
